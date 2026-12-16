@@ -67,7 +67,7 @@ const galleryItems = [
   { title: 'Details that shine', category: 'THE FINISHING TOUCH', image: 'photo-1522335789203-aabd1fc54bc9' },
   { title: 'Feel like yourself', category: 'PERSONAL CARE', image: 'photo-1519699047748-de8e457a634e' },
   { title: 'Your next look', category: 'STYLE INSPIRATION', image: 'photo-1560869713-7d0a29430803' },
-  { title: 'A warm welcome', category: 'IN KAMPALA', image: 'photo-1524250502761-1ac6f2e30d43' },
+  { title: 'A warm welcome', category: 'IN BIDIBIDI', image: 'photo-1524250502761-1ac6f2e30d43' },
 ];
 
 function PageLink({ to, children, className = '', ...props }: { to: Page; children: ReactNode; className?: string; 'aria-label'?: string }) {
@@ -89,7 +89,7 @@ function Header({ page }: { page: Page }) {
     <div className="top">
       <a href={`tel:${phone}`}><Phone /> {phone}</a><i />
       <a href={`https://wa.me/${whatsappNumber}`} target="_blank" rel="noreferrer"><MessageCircle /> Chat on WhatsApp</a><i />
-      <span><MapPin /> Kampala, Uganda</span>
+      <span><MapPin /> Bidibidi Refugee Settlement, Zone 2</span>
       <div className="social"><span>f</span><span>◎</span></div>
     </div>
     <header>
@@ -115,7 +115,7 @@ function Footer() {
     </section>
     <footer>
       <Brand />
-      <span>Professional beauty. Personal care. Kampala, Uganda.</span>
+      <span>Professional beauty. Personal care. Bidibidi Refugee Settlement, Zone 2.</span>
       <a href={`tel:${phone}`}>{phone}</a>
       <span>© {new Date().getFullYear()} Splendor’s Enterprise</span>
     </footer>
@@ -138,7 +138,7 @@ function HomePage() {
       <div className="copy">
         <span className="eyebrow">BEAUTY · CARE · CONFIDENCE</span>
         <h1>Feel beautiful.<br /><em>Be unforgettable.</em></h1>
-        <p>Professional hair and beauty services, made for you. Quality care, beautiful styles, and a warm welcome in Kampala.</p>
+        <p>Professional hair and beauty services, made for you. Quality care, beautiful styles, and a warm welcome in Bidibidi Refugee Settlement, Zone 2.</p>
         <div className="actions"><PageLink to="contact" className="gold"><CalendarDays /> Book an appointment</PageLink><PageLink to="services" className="outline">Explore services</PageLink></div>
         <div className="proof"><span><Check /> Skilled stylists</span><span><Check /> Care you can trust</span></div>
       </div>
@@ -170,7 +170,7 @@ function ServicesPreview() {
 
 function AboutPage() {
   return <>
-    <PageIntro eyebrow="A LITTLE ABOUT US" title={<>Beauty with care,<br /><em>in every detail.</em></>} description="A welcoming Kampala salon where personal care, thoughtful service, and your own sense of style come together." />
+    <PageIntro eyebrow="A LITTLE ABOUT US" title={<>Beauty with care,<br /><em>in every detail.</em></>} description="A welcoming salon in Bidibidi Refugee Settlement, Zone 2, where personal care, thoughtful service, and your own sense of style come together." />
     <section className="about-story content-section">
       <div className="about-photo"><div className="about-photo-note"><Sparkles /><span>Care that feels personal</span></div></div>
       <div className="about-copy"><span className="eyebrow">WELCOME TO SPLENDOR’S</span><h2>Feel good in<br /><em>your own style.</em></h2>
@@ -184,7 +184,7 @@ function AboutPage() {
       <article><div className="icon"><ShieldCheck /></div><h3>A warm welcome</h3><p>We want every guest to feel at ease in a clean, friendly space from the moment they arrive.</p></article>
       <article><div className="icon"><Sparkles /></div><h3>Style with confidence</h3><p>Good hair is personal. We help you find a look that feels comfortable, beautiful, and true to you.</p></article>
     </div></section>
-    <section className="about-location"><MapPin /><div><span className="eyebrow">COME SAY HELLO</span><h2>Find us in Kampala.</h2><p>We’d love to welcome you in and help plan your next visit.</p></div><PageLink to="contact" className="gold">Get in touch <ArrowRight /></PageLink></section>
+    <section className="about-location"><MapPin /><div><span className="eyebrow">COME SAY HELLO</span><h2>Find us in Bidibidi, Zone 2.</h2><p>We’d love to welcome you in and help plan your next visit.</p></div><PageLink to="contact" className="gold">Get in touch <ArrowRight /></PageLink></section>
   </>;
 }
 
@@ -202,7 +202,7 @@ function GalleryPage() {
   return <>
     <PageIntro eyebrow="THE STYLE GALLERY" title={<>A little inspiration<br /><em>for your next look.</em></>} description="Browse a collection of hair and beauty moments, and save the styles you’d love to talk about at your next visit." />
     <section className="gallery-section content-section">
-      <div className="gallery-heading"><span>STYLE NOTES · KAMPALA</span><span>01 — 06</span></div>
+      <div className="gallery-heading"><span>STYLE NOTES · BIDIBIDI</span><span>01 — 06</span></div>
       <div className="gallery-grid">{galleryItems.map((item, index) => <article className={`gallery-card gallery-card-${index + 1}`} key={item.title}>
         <img src={`https://images.unsplash.com/${item.image}?auto=format&fit=crop&w=1100&q=85`} alt={item.title} loading="lazy" />
         <div className="gallery-overlay"><span>{item.category}</span><h2>{item.title}</h2><PageLink to="contact" aria-label={`Ask us about ${item.title}`}><ArrowDownRight /></PageLink></div>
@@ -248,7 +248,7 @@ function ContactPage() {
         <p>Share a little about what you’re looking for and we’ll continue the conversation on WhatsApp.</p>
         <a className="contact-method" href={`tel:${phone}`}><span className="contact-icon"><Phone /></span><span><small>CALL US</small><strong>{phone}</strong></span><ChevronRight /></a>
         <a className="contact-method" href={`https://wa.me/${whatsappNumber}`} target="_blank" rel="noreferrer"><span className="contact-icon"><MessageCircle /></span><span><small>WHATSAPP</small><strong>Chat with us</strong></span><ChevronRight /></a>
-        <div className="contact-method location-method"><span className="contact-icon"><MapPin /></span><span><small>FIND US</small><strong>Kampala, Uganda</strong></span></div>
+        <div className="contact-method location-method"><span className="contact-icon"><MapPin /></span><span><small>FIND US</small><strong>Bidibidi Refugee Settlement, Zone 2</strong></span></div>
       </div>
       <form className="contact-form" onSubmit={handleSubmit}>
         <span className="eyebrow">PLAN YOUR VISIT</span><h2>How can we help?</h2>
