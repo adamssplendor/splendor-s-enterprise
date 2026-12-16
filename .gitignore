@@ -1,0 +1,6 @@
+﻿node_modules/
+dist/
+.github-publish-tmp/
+.env
+.env.*
+!.env.example
